@@ -1,17 +1,17 @@
 
 # TP Traitement d'Images et Vision par Ordinateur
 
-**Auteur :** [TON NOM ICI]  
+**Auteur :** KOGHENE LAZOU ERIC  
 **Langage :** Python 3  
 **Format :** Jupyter Notebook
 
-## 📋 Description du Projet
+##  Description du Projet
 
 Ce projet implémente l'ensemble des algorithmes de traitement d'images et de vision par ordinateur abordés dans les supports de cours. 
 
 L'objectif principal est de démontrer la compréhension mathématique des opérations. Par conséquent, **tous les algorithmes de traitement (convolution, segmentation, morphologie, etc.) ont été implémentés "from scratch"** (à la main) en utilisant `NumPy`. La librairie `OpenCV` n'est utilisée que pour le chargement et l'affichage des images.
 
-## 🛠️ Installation
+##  Installation
 
 1. Assurez-vous d'avoir **Python 3.x** installé.
 2. Placez-vous dans le dossier racine du projet via le terminal.
@@ -23,7 +23,7 @@ pip install -r requirements.txt
 
 *Les dépendances principales sont : `numpy`, `matplotlib`, `opencv-python`, `ipywidgets`.*
 
-## 🚀 Guide de Test 
+##  Guide de Test 
 
 Le projet est conçu pour être testé via un unique point d'entrée : le fichier **`main.ipynb`**.
 
@@ -33,7 +33,7 @@ Le projet est conçu pour être testé via un unique point d'entrée : le fichie
 2. **Exécution :** Cliquez sur **"Run All"** (ou "Exécuter tout") pour lancer toutes les cellules.
 3. **Lecture du rapport :** Le notebook est structuré de manière pédagogique (Phase 1 à Phase 7), alternant explications théoriques et démonstrations visuelles sur l'image de référence (*Lena*).
 
-### 🎛️ Interface Interactive 
+### 🎛 Interface Interactive 
 
 À la toute fin du notebook (Dernière section), une **interface graphique interactive** a été mise en place. Elle permet de :
 *   Sélectionner un algorithme dans un menu déroulant.
@@ -42,7 +42,7 @@ Le projet est conçu pour être testé via un unique point d'entrée : le fichie
 
 ---
 
-## 📂 Architecture du Code
+##  Architecture du Code
 
 Afin de garantir un code propre et maintenable, les implémentations mathématiques ont été séparées du notebook de présentation. Elles se trouvent dans le dossier `src/` :
 
